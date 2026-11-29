@@ -1,1 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Richie Reich Syahputra – Pelajar dan Pembelajar Python</title>
+<meta name="description" content="Portofolio Richie Reich Syahputra, siswa SMAN 20 Batam yang sedang belajar Python dan membuat website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF2F7; --surface:#FFFFFF; --ink:#14213D; --muted:#5B6678; --line:#D5DCE8;
+  --accent:#2F6BFF; --accent-ink:#FFFFFF; --mark:#FFB703;
+  --code-bg:#14213D; --code-ink:#E8EDF7; --code-key:#8FB0FF;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0F1626; --surface:#16203A; --ink:#E8EDF7; --muted:#9AA7BF; --line:#26324F;
+    --accent:#7AA2FF; --accent-ink:#0F1626; --code-bg:#0A1020;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Sora",system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
 
+header.nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.nav strong{font-family:"Sora",sans-serif}
+.nav nav a{margin-left:20px;color:var(--muted);text-decoration:none;font-size:15px}
+.nav nav a:hover{color:var(--ink)}
+
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding:88px 0 72px}
+.hero h1{font-size:clamp(36px,6vw,58px);font-weight:800;letter-spacing:-.03em}
+.hero p{color:var(--muted);max-width:46ch;margin:20px 0 28px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:600}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);margin-left:8px}
+pre{margin:0;background:var(--code-bg);color:var(--code-ink);padding:24px;border-radius:10px;font:14.5px/1.8 ui-monospace,Consolas,monospace;overflow-x:auto;border-left:4px solid var(--mark)}
+.k{color:var(--code-key)} .s{color:var(--mark)}
+
+section{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:56px 0;border-top:1px solid var(--line)}
+section h2{font-size:24px}
+.item{padding:0 0 28px;margin:0 0 28px;border-bottom:1px solid var(--line)}
+.item:last-child{border:0;margin:0;padding:0}
+.item h3{font-size:19px;margin-bottom:6px}
+.item p{margin:0 0 10px;color:var(--muted)}
+.tags span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:14px;margin:0 6px 6px 0}
+.skill{margin-bottom:18px}
+.skill div.row{display:flex;justify-content:space-between;font-weight:600;margin-bottom:6px}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent)}
+.when{font-size:14px;color:var(--muted);margin-bottom:2px}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:15px}
+
+@media (max-width:720px){
+  .hero{grid-template-columns:1fr;padding:56px 0 48px}
+  section{grid-template-columns:1fr;gap:20px}
+  .nav nav a{margin-left:14px}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <strong>Richie Reich Syahputra</strong>
+    <nav>
+      <a href="#tentang">Tentang</a>
+      <a href="#skill">Skill</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Halo, saya Richie Reich Syahputra.</h1>
+      <p>Siswa SMAN 20 Batam berumur 15 tahun yang sedang belajar Python dan membuat website.</p>
+      <a class="btn" href="#proyek">Lihat proyek saya</a>
+      <a class="btn ghost" href="#kontak">Hubungi saya</a>
+    </div>
+<pre><code><span class="k">profil</span> = {
+    <span class="k">"nama"</span>: <span class="s">"Richie Reich Syahputra"</span>,
+    <span class="k">"sekolah"</span>: <span class="s">"SMAN 20 Batam"</span>,
+    <span class="k">"umur"</span>: 15,
+    <span class="k">"belajar"</span>: [<span class="s">"Python"</span>, <span class="s">"HTML"</span>, <span class="s">"CSS"</span>],
+}</code></pre>
+  </div>
+
+  <section id="tentang">
+    <h2>Tentang saya</h2>
+    <div>
+      <p style="margin:0;max-width:60ch">Saya Richie Reich Syahputra, siswa SMAN 20 Batam. Saat ini saya sedang belajar Python dan membuat website, dan halaman ini adalah tempat saya mengumpulkan hasil belajar. Saya senang mencoba hal baru dan belajar dari setiap proyek yang saya kerjakan.</p>
+    </div>
+  </section>
+
+  <section id="skill">
+    <h2>Yang sedang saya pelajari</h2>
+    <div class="tags">
+      <span>Python</span><span>HTML</span><span>CSS</span><span>Visual Studio Code</span>
+    </div>
+  </section>
+
+  <section id="proyek">
+    <h2>Proyek</h2>
+    <div>
+      <div class="item">
+        <h3>Website portofolio pribadi</h3>
+        <p>Halaman yang sedang kamu lihat ini. Saya membuatnya dengan HTML dan CSS, dan membuat versi Python-nya dengan Streamlit.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>Python</span></div>
+      </div>
+      <div class="item">
+        <h3>Proyek berikutnya</h3>
+        <p>Sedang dikerjakan. Segera hadir di sini.</p>
+        <div class="tags"><span>Python</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pendidikan">
+    <h2>Pendidikan</h2>
+    <div>
+      <div class="item">
+        <div class="when">Sekarang</div>
+        <h3>Siswa, SMAN 20 Batam</h3>
+        <p>Belajar di bangku SMA sambil mempelajari pemrograman.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak</h2>
+    <div>
+      <p style="margin:0 0 8px">Ingin berkenalan atau berdiskusi soal coding? Hubungi saya lewat email:</p>
+      <p style="margin:0;font-weight:600;font-size:19px">r.reichsyah@gmail.com</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Richie Reich Syahputra. Dibuat dengan HTML dan CSS.</div>
+</footer>
+
+</body>
+</html>
